@@ -1566,6 +1566,7 @@ def layout(*, titolo, descr, corpo, rel, sezione, home=False, assoluto=False, re
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
 <title>{H(titolo_pagina)}</title>
 <meta name="description" content="{H(descr)}">
 <meta name="theme-color" content="{GIALLO_PECK}">
